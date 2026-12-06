@@ -1,0 +1,20 @@
+{
+  "name": "unicon_plugins",
+  "package": "unicon.plugins",
+  "version": "1.0.0",
+  "title": "مكتبة unicon_plugins — مكتبة unicon للغة APL للغة APL",
+  "description": "مكتبة unicon للغة APL. كلمات عربية للغة APL تلف حزمة unicon.",
+  "entry": "unicon_plugins_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "unicon.plugins"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unicon_plugins"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unicon_plugins"
+}
