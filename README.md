@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة unicon_plugins للغة APL
 
 مكتبة unicon للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `unicon`.
